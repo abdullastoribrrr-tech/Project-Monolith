@@ -22,3 +22,5 @@ Info:
      UART. Linked to CM4 over SPI + UART.
    - Power: USB-C -> ESD -> BQ25895 charger -> battery/system rails ->
      5 V buck (CM4 + audio) -> 3.3 V LDO (ESP32-P4 + logic).
+
+Make sure to give me feedback since this is the first version and it isn't the best. You have the freedom of flashing any operating system on this but if you brick it, it won't be my fault!
