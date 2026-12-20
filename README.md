@@ -1,5 +1,5 @@
 # Project-Monolith
-Project monolith is the beginning of a new open source super secure custom open source phone that you can assemble in the comfort of your own home.
+Project monolith is the beginning of a new super secure custom open source phone that you can assemble in the comfort of your own home.
 The first model (M1-#101#) will have a smartphone main PCB integrating a Raspberry Pi CM4, ESP32-P4 coprocessor, AMOLED touchscreen, dual MIPI cameras, cellular modem/SIM, fingerprint and motion sensors, audio, microSD, USB-C, and Li-Po charging/power regulation.
 It will have a super secure OS that will protect your privacy and data while simultaneously being able to compete with older flagship phones in terms of performance and features.
 AI features will also be added like object detection and image upscaling since the cameras will be 50 megapixels.
